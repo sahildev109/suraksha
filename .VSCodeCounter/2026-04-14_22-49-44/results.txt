@@ -1,0 +1,119 @@
+Date : 2026-04-14 22:49:44
+Directory : c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1
+Total : 56 files,  15834 codes, 128 comments, 740 blanks, all 16702 lines
+
+Languages
++----------------+------------+------------+------------+------------+------------+
+| language       | files      | code       | comment    | blank      | total      |
++----------------+------------+------------+------------+------------+------------+
+| JSON           |          6 |     10,442 |          0 |          6 |     10,448 |
+| JavaScript JSX |         25 |      4,102 |        120 |        486 |      4,708 |
+| JavaScript     |         13 |      1,122 |          3 |        202 |      1,327 |
+| Markdown       |          2 |         60 |          0 |         29 |         89 |
+| Solidity       |          1 |         48 |          1 |          7 |         56 |
+| HTML           |          2 |         26 |          0 |          2 |         28 |
+| PostCSS        |          2 |         16 |          1 |          4 |         21 |
+| Dotenv         |          1 |         14 |          3 |          4 |         21 |
+| XML            |          4 |          4 |          0 |          0 |          4 |
++----------------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                                      | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                                         |         56 |     15,834 |        128 |        740 |     16,702 |
+| authority-app                                                                                             |         23 |      7,339 |         99 |        326 |      7,764 |
+| authority-app\client                                                                                      |         20 |      5,731 |         99 |        268 |      6,098 |
+| authority-app\client (Files)                                                                              |          6 |      3,662 |          1 |         15 |      3,678 |
+| authority-app\client\public                                                                               |          1 |          1 |          0 |          0 |          1 |
+| authority-app\client\src                                                                                  |         13 |      2,068 |         98 |        253 |      2,419 |
+| authority-app\client\src (Files)                                                                          |          3 |         43 |          1 |          7 |         51 |
+| authority-app\client\src\assets                                                                           |          1 |          1 |          0 |          0 |          1 |
+| authority-app\client\src\components                                                                       |          5 |        847 |         45 |        121 |      1,013 |
+| authority-app\client\src\pages                                                                            |          4 |      1,177 |         52 |        125 |      1,354 |
+| authority-app\server                                                                                      |          3 |      1,608 |          0 |         58 |      1,666 |
+| authority-app\server (Files)                                                                              |          2 |      1,249 |          0 |          2 |      1,251 |
+| authority-app\server\src                                                                                  |          1 |        359 |          0 |         56 |        415 |
+| suraksha                                                                                                  |         33 |      8,495 |         29 |        414 |      8,938 |
+| suraksha (Files)                                                                                          |          7 |      5,721 |          4 |         34 |      5,759 |
+| suraksha\contracts                                                                                        |          1 |         48 |          1 |          7 |         56 |
+| suraksha\public                                                                                           |          1 |          1 |          0 |          0 |          1 |
+| suraksha\server                                                                                           |          7 |        651 |          1 |        130 |        782 |
+| suraksha\server (Files)                                                                                   |          1 |        122 |          0 |         22 |        144 |
+| suraksha\server\config                                                                                    |          1 |         16 |          0 |          3 |         19 |
+| suraksha\server\db                                                                                        |          1 |         44 |          1 |         11 |         56 |
+| suraksha\server\routes                                                                                    |          1 |        228 |          0 |         36 |        264 |
+| suraksha\server\services                                                                                  |          2 |        193 |          0 |         48 |        241 |
+| suraksha\server\utils                                                                                     |          1 |         48 |          0 |         10 |         58 |
+| suraksha\src                                                                                              |         17 |      2,074 |         23 |        243 |      2,340 |
+| suraksha\src (Files)                                                                                      |          3 |         52 |          1 |         17 |         70 |
+| suraksha\src\assets                                                                                       |          1 |          1 |          0 |          0 |          1 |
+| suraksha\src\components                                                                                   |          3 |        230 |         12 |         34 |        276 |
+| suraksha\src\i18n                                                                                         |          1 |        585 |          0 |         16 |        601 |
+| suraksha\src\layout                                                                                       |          1 |        125 |          0 |         27 |        152 |
+| suraksha\src\pages                                                                                        |          7 |      1,059 |         10 |        143 |      1,212 |
+| suraksha\src\utils                                                                                        |          1 |         22 |          0 |          6 |         28 |
++-----------------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| filename                                                                                                  | language       | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\README.md                       | Markdown       |          9 |          0 |          8 |         17 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\eslint.config.js                | JavaScript     |         28 |          0 |          2 |         30 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\index.html                      | HTML           |         13 |          0 |          1 |         14 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\package-lock.json               | JSON           |      3,574 |          0 |          1 |      3,575 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\package.json                    | JSON           |         32 |          0 |          1 |         33 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\public\vite.svg                 | XML            |          1 |          0 |          0 |          1 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\App.jsx                     | JavaScript JSX |         28 |          0 |          5 |         33 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\assets\react.svg            | XML            |          1 |          0 |          0 |          1 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\components\AlertCards.jsx   | JavaScript JSX |         99 |          6 |         11 |        116 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\components\MapSection.jsx   | JavaScript JSX |        442 |         12 |         66 |        520 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\components\Sidebar.jsx      | JavaScript JSX |        113 |          9 |         13 |        135 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\components\Topbar.jsx       | JavaScript JSX |         76 |          8 |         15 |         99 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\components\TouristTable.jsx | JavaScript JSX |        117 |         10 |         16 |        143 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\index.css                   | PostCSS        |          6 |          1 |          0 |          7 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\main.jsx                    | JavaScript JSX |          9 |          0 |          2 |         11 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\pages\Dashboard.jsx         | JavaScript JSX |        609 |         15 |         63 |        687 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\pages\Incidents.jsx         | JavaScript JSX |        187 |         12 |         20 |        219 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\pages\TouristDetails.jsx    | JavaScript JSX |        214 |         12 |         23 |        249 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\src\pages\Tourists.jsx          | JavaScript JSX |        167 |         13 |         19 |        199 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\client\vite.config.js                  | JavaScript     |          6 |          1 |          2 |          9 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\server\package-lock.json               | JSON           |      1,228 |          0 |          1 |      1,229 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\server\package.json                    | JSON           |         21 |          0 |          1 |         22 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\authority-app\server\src\server.js                   | JavaScript     |        359 |          0 |         56 |        415 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\.env                                        | Dotenv         |         14 |          3 |          4 |         21 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\README.md                                   | Markdown       |         51 |          0 |         21 |         72 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\contracts\TouristKYCRegistry.sol            | Solidity       |         48 |          1 |          7 |         56 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\eslint.config.js                            | JavaScript     |         28 |          0 |          2 |         30 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\index.html                                  | HTML           |         13 |          0 |          1 |         14 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\package-lock.json                           | JSON           |      5,543 |          0 |          1 |      5,544 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\package.json                                | JSON           |         44 |          0 |          1 |         45 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\public\vite.svg                             | XML            |          1 |          0 |          0 |          1 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\config\env.js                        | JavaScript     |         16 |          0 |          3 |         19 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\db\mongo.js                          | JavaScript     |         44 |          1 |         11 |         56 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\index.js                             | JavaScript     |        122 |          0 |         22 |        144 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\routes\kycRoutes.js                  | JavaScript     |        228 |          0 |         36 |        264 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\services\blockchainService.js        | JavaScript     |         63 |          0 |         16 |         79 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\services\ipfsService.js              | JavaScript     |        130 |          0 |         32 |        162 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\server\utils\logger.js                      | JavaScript     |         48 |          0 |         10 |         58 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\App.jsx                                 | JavaScript JSX |         27 |          1 |         11 |         39 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\assets\react.svg                        | XML            |          1 |          0 |          0 |          1 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\components\BottomNav.jsx                | JavaScript JSX |         90 |         12 |         18 |        120 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\components\BroadcastOverlay.jsx         | JavaScript JSX |        110 |          0 |         12 |        122 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\components\LanguageSelector.jsx         | JavaScript JSX |         30 |          0 |          4 |         34 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\i18n\LanguageContext.jsx                | JavaScript JSX |        585 |          0 |         16 |        601 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\index.css                               | PostCSS        |         10 |          0 |          4 |         14 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\layout\TouristLayout.jsx                | JavaScript JSX |        125 |          0 |         27 |        152 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\main.jsx                                | JavaScript JSX |         15 |          0 |          2 |         17 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\Account.jsx                       | JavaScript JSX |         50 |          0 |          8 |         58 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\Alerts.jsx                        | JavaScript JSX |         15 |          0 |          4 |         19 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\Home.jsx                          | JavaScript JSX |        179 |          1 |         27 |        207 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\LandingPage.jsx                   | JavaScript JSX |         93 |          9 |         13 |        115 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\Map.jsx                           | JavaScript JSX |        310 |          0 |         48 |        358 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\Register.jsx                      | JavaScript JSX |        376 |          0 |         35 |        411 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\pages\SOS.jsx                           | JavaScript JSX |         36 |          0 |          8 |         44 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\src\utils\session.js                        | JavaScript     |         22 |          0 |          6 |         28 |
+| c:\Users\sahil salap\Desktop\_PROJECTS\suraksha_dft1\suraksha\vite.config.js                              | JavaScript     |         28 |          1 |          4 |         33 |
+| Total                                                                                                     |                |     15,834 |        128 |        740 |     16,702 |
++-----------------------------------------------------------------------------------------------------------+----------------+------------+------------+------------+------------+
